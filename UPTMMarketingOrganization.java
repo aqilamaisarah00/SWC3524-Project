@@ -243,7 +243,7 @@ public static void main(String[] args)
 
 
     //--- Splay Tree Demo (performance)
-    System.out.println("\n--- SPLAY TREE DEMO ---");
+    System.out.println("\n--- SPLAY TREE ---");
     SplayTree tree = new SplayTree();
 
     tree.insert(20);
@@ -260,7 +260,7 @@ public static void main(String[] args)
 
 
     //--- Min-Heap Demo   
-    System.out.println("\n--- MIN HEAP DEMO ---");
+    System.out.println("\n--- MIN HEAP ---");
 
     MinHeap heap = new MinHeap();
 
@@ -277,7 +277,7 @@ public static void main(String[] args)
 
 
     //--- Max-Heap Demo
-    System.out.println("\n--- MAX HEAP DEMO ---");
+    System.out.println("\n--- MAX HEAP ---");
 
     MaxHeap maxHeap = new MaxHeap();
 
