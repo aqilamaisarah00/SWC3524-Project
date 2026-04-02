@@ -152,8 +152,8 @@ public class UPTMMarketingOptimization{
         return root != null ? root.key : -1;
     }
 }
-
-    static int[][] costMatrix = { //call for 
+    //DIVIDE AND CONQUER
+    static int[][] costMatrix = {  
         {0, 15, 25, 35},
         {15, 0, 30, 28},
         {25, 30, 0, 20},
@@ -166,7 +166,7 @@ public class UPTMMarketingOptimization{
     static int minCostGlobal = Integer.MAX_VALUE;
 
 
- public static String divideAndConquerMCOP(int[][] dist)
+ public static String divideAndConquerMCOP(int[][] dist) //main Divide and Conquer part
  {
     int n = dist.length;
 
@@ -184,7 +184,7 @@ public class UPTMMarketingOptimization{
  }//end of a static method
 
 
- private static int divideAndConquerHelper(int pos, boolean[] visited,int currentCost, int[][] dist, int n, String path)
+ private static int divideAndConquerHelper(int pos, boolean[] visited,int currentCost, int[][] dist, int n, String path) //divide and conquer helper
 {
    if(allVisited(visited))
     {
@@ -225,7 +225,7 @@ public class UPTMMarketingOptimization{
     return minCost;
  }//end of a static method
 
- private static boolean allVisited(boolean[] visited)
+ private static boolean allVisited(boolean[] visited) //check if all visited 
  {
       for(boolean v : visited)
     {
@@ -238,8 +238,8 @@ public class UPTMMarketingOptimization{
 public static void main(String[] args)
 {
     //--- Divide & Conquer
-    System.out.println("\n--- MCOP RESULTS ---");
-    System.out.println(divideAndConquerMCOP(costMatrix));
+    System.out.println("\n--- MCOP RESULTS ---"); 
+    System.out.println(divideAndConquerMCOP(costMatrix)); //for divide and conquer only
 
 
     //--- Splay Tree Demo (performance)
